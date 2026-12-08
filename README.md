@@ -1,2 +1,1 @@
-# Catalogo-de-games
-atividade em dupla ADS II senac, gustavo e carine
+Repo dedicado a entrega de atividades webdev
